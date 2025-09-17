@@ -1,11 +1,7 @@
 package javaPack;
 
-import java.time.LocalDate;
-import java.util.Scanner;
-
 public class Person 
 {
-	Scanner input = new Scanner(System.in);
 	
 	private String firstname;
 	private String lastname;
@@ -25,32 +21,27 @@ public class Person
 	
 	public String FullnameUpper()
 	{
-		String completename;
-		completename = firstname + " " + lastname;
-		return completename.toUpperCase();
+		return Fullname().toUpperCase();
 	}
 	
 	public String FullnameLower()
 	{
-		String completename;
-		completename = firstname + " " + lastname;
-		return completename.toLowerCase();
+		return Fullname().toLowerCase();
 	}
 	
 	public int FullnameLength()
 	{
-		String completename;
-		completename = firstname + " " + lastname;
-		return completename.length();
+		return Fullname().length();
 	}
 	
 	public int PersonAge()
 	{
-		System.out.print("Enter year of birth: ");
-		int Birthyear = input.nextInt();
-		int PresentYear = LocalDate.now().getYear();
+		int Birthyear = 2008;
+		int PresentYear = 2025;
 		int age = PresentYear - Birthyear;
 		return age;
 	}
 	
 }
+
+
